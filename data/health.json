@@ -1,17 +1,17 @@
 {
- "checked_at": "2026-12-01T02:34:08.677647+00:00",
+ "checked_at": "2026-12-02T03:01:47.975974+00:00",
  "sources": {
   "lennys-newsletter": {
    "status": "ok",
-   "total": 101
+   "total": 102
   },
   "one-useful-thing": {
    "status": "ok",
-   "total": 10
+   "total": 9
   },
   "latent-space": {
    "status": "ok",
-   "total": 176
+   "total": 178
   },
   "fs-blog": {
    "status": "ok",
@@ -19,11 +19,11 @@
   },
   "bens-bites": {
    "status": "ok",
-   "total": 53
+   "total": 54
   },
   "stratechery": {
    "status": "ok",
-   "total": 83
+   "total": 84
   },
   "firstround-review": {
    "status": "ok",
