@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-04T08:01:54.439296+00:00",
+ "checked_at": "2026-12-04T20:59:07.045398+00:00",
  "sources": {
   "lennys-newsletter": {
    "status": "ok",
@@ -11,7 +11,7 @@
   },
   "latent-space": {
    "status": "ok",
-   "total": 182
+   "total": 184
   },
   "fs-blog": {
    "status": "ok",
@@ -23,7 +23,7 @@
   },
   "stratechery": {
    "status": "ok",
-   "total": 86
+   "total": 88
   },
   "firstround-review": {
    "status": "ok",
