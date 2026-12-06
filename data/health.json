@@ -1,17 +1,17 @@
 {
- "checked_at": "2026-12-06T07:48:20.100083+00:00",
+ "checked_at": "2026-12-06T20:42:21.912106+00:00",
  "sources": {
   "lennys-newsletter": {
    "status": "ok",
-   "total": 103
+   "total": 104
   },
   "one-useful-thing": {
    "status": "ok",
-   "total": 9
+   "total": 8
   },
   "latent-space": {
    "status": "ok",
-   "total": 186
+   "total": 187
   },
   "fs-blog": {
    "status": "ok",
