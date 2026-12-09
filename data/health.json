@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-08T18:46:06.752385+00:00",
+ "checked_at": "2026-12-09T11:40:29.843959+00:00",
  "sources": {
   "lennys-newsletter": {
    "status": "ok",
@@ -23,7 +23,7 @@
   },
   "stratechery": {
    "status": "ok",
-   "total": 90
+   "total": 91
   },
   "firstround-review": {
    "status": "ok",
