@@ -1,8 +1,22 @@
 {
  "source_id": "stratechery",
- "updated_at": "2026-12-10T23:06:04.063834+00:00",
- "count": 92,
+ "updated_at": "2026-12-11T15:23:02.419305+00:00",
+ "count": 93,
  "articles": [
+  {
+   "id": "25aa10f794322c76",
+   "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+   "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
+   "author": "Ben Thompson",
+   "published_at": "2026-12-11T11:00:00+00:00",
+   "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+   "content_html": "<p class=\"wp-block-paragraph\">Sharp Tech is, for the first time, available on video. You have two ways you can watch it: on YouTube or Spotify.</p>\n\n\n\n<h3 class=\"wp-block-heading\">YouTube</h3>\n\n\n\n<figure class=\"wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio\"><div class=\"wp-block-embed__wrapper\">\n\n</div></figure>\n\n\n\n<h3 class=\"wp-block-heading\">Spotify</h3>\n\n\n\n<figure class=\"wp-block-embed is-type-video is-provider-spotify wp-block-embed-spotify wp-embed-aspect-16-9 wp-has-aspect-ratio\"><div class=\"wp-block-embed__wrapper\">\n\n</div></figure>\n\n\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\">\n\n\n\n<p class=\"wp-block-paragraph\">In addition, on Sunday there will be a subscriber-only episode on the subscriber-only feed; this week’s topics include bots blocking agents, tech skepticism, The New York Times, internal models, and holiday gifts.</p>\n\n\n\n<p class=\"wp-block-paragraph\">If you haven’t yet added your subscriber feed to your podcast player, you can do so at <a href=\"https://sharptech.fm/member\" rel=\"noopener nofollow\">sharptech.fm</a>.</p>\n\n\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\">\n\n\n\n<p class=\"wp-block-paragraph\">We are going to send out these emails about new videos every week; if you don’t want to receive them, you can update your email preferences <a href=\"https://stratechery.passport.online/member/account/delivery\" rel=\"noopener nofollow\">on Passport</a>:</p>\n\n\n\n<figure class=\"wp-block-image size-full\"><img alt=\"\" class=\"wp-image-20500\" height=\"820\" src=\"https://i0.wp.com/stratechery.com/wp-content/uploads/2026/10/CleanShot-2026-10-23-at-00.20.55%402x.png?resize=1580%2C820&amp;ssl=1\" width=\"1580\"></figure>\n\n\n\n<p class=\"wp-block-paragraph\">Have a great weekend!</p>",
+   "content_status": "full",
+   "source_id": "stratechery",
+   "source_name": "Stratechery",
+   "category": "商业判断",
+   "fetched_at": "2026-12-11T15:23:01.131325+00:00"
+  },
   {
    "id": "eb04c84ad479c3b9",
    "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
