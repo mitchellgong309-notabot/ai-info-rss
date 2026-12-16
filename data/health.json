@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-15T14:09:16.363290+00:00",
+ "checked_at": "2026-12-16T08:41:53.062912+00:00",
  "sources": {
   "lennys-newsletter": {
    "status": "ok",
-   "total": 113
+   "total": 114
   },
   "one-useful-thing": {
    "status": "ok",
@@ -11,7 +11,7 @@
   },
   "latent-space": {
    "status": "ok",
-   "total": 199
+   "total": 200
   },
   "fs-blog": {
    "status": "ok",
@@ -19,7 +19,7 @@
   },
   "bens-bites": {
    "status": "ok",
-   "total": 55
+   "total": 56
   },
   "stratechery": {
    "status": "ok",
@@ -35,7 +35,7 @@
   },
   "a16z-ai": {
    "status": "ok",
-   "total": 20
+   "total": 21
   }
  }
 }
