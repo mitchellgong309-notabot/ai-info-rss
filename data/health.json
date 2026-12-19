@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-18T22:10:13.079122+00:00",
+ "checked_at": "2026-12-19T21:28:46.902147+00:00",
  "sources": {
   "lennys-newsletter": {
    "status": "ok",
-   "total": 114
+   "total": 115
   },
   "one-useful-thing": {
    "status": "ok",
@@ -22,7 +22,8 @@
    "total": 56
   },
   "stratechery": {
-   "status": "ok",
+   "status": "error",
+   "error": "HTTP 请求失败: Client error '403 Forbidden' for url 'https://stratechery.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
    "total": 100
   },
   "firstround-review": {
