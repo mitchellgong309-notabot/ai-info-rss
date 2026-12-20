@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-19T21:28:46.902147+00:00",
+ "checked_at": "2026-12-20T05:17:37.165722+00:00",
  "sources": {
   "lennys-newsletter": {
    "status": "ok",
@@ -19,7 +19,7 @@
   },
   "bens-bites": {
    "status": "ok",
-   "total": 56
+   "total": 55
   },
   "stratechery": {
    "status": "error",
