@@ -1,13 +1,13 @@
 {
- "checked_at": "2026-12-20T05:17:37.165722+00:00",
+ "checked_at": "2026-12-22T00:47:49.669563+00:00",
  "sources": {
   "lennys-newsletter": {
    "status": "ok",
-   "total": 115
+   "total": 117
   },
   "one-useful-thing": {
    "status": "ok",
-   "total": 8
+   "total": 9
   },
   "latent-space": {
    "status": "ok",
