@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-22T00:47:49.669563+00:00",
+ "checked_at": "2026-12-22T14:20:43.684211+00:00",
  "sources": {
   "lennys-newsletter": {
    "status": "ok",
-   "total": 117
+   "total": 118
   },
   "one-useful-thing": {
    "status": "ok",
@@ -19,7 +19,7 @@
   },
   "bens-bites": {
    "status": "ok",
-   "total": 55
+   "total": 54
   },
   "stratechery": {
    "status": "error",
