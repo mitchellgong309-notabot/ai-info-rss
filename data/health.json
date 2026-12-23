@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-22T14:20:43.684211+00:00",
+ "checked_at": "2026-12-23T14:01:13.932854+00:00",
  "sources": {
   "lennys-newsletter": {
    "status": "ok",
-   "total": 118
+   "total": 119
   },
   "one-useful-thing": {
    "status": "ok",
@@ -31,9 +31,8 @@
    "total": 0
   },
   "the-batch": {
-   "status": "error",
-   "error": "列表页请求失败: Client error '403 Forbidden' for url 'https://www.deeplearning.ai/the-batch/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-   "total": 34
+   "status": "ok",
+   "total": 35
   },
   "a16z-ai": {
    "status": "ok",
