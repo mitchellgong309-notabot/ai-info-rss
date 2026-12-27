@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-27T13:37:26.321224+00:00",
+ "checked_at": "2026-12-27T22:27:42.250131+00:00",
  "sources": {
   "lennys-newsletter": {
    "status": "ok",
@@ -7,7 +7,7 @@
   },
   "one-useful-thing": {
    "status": "ok",
-   "total": 9
+   "total": 8
   },
   "latent-space": {
    "status": "ok",
